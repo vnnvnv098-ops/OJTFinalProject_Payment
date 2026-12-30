@@ -1,0 +1,11 @@
+Run these commands - 
+
+setx DB_USERNAME "root"      (Replace root with your actual Database Username)
+setx DB_PASSWORD "12345"     (Replace 12345 with your actual Database Password)
+
+Then check if they return successfully - 
+
+echo $env:DB_USERNAME
+echo $env:DB_PASSWORD
+
+Then restart the computer, then you can continue with development.
