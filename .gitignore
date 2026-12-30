@@ -87,6 +87,7 @@ user_uploads/
 # ==========================================
 
 .metadata/
+.settings/
 bin/
 *.tmp
 *.bak
@@ -96,7 +97,6 @@ bin/
 # Keep Eclipse project metadata:
 # .project
 # .classpath
-# .settings/
 
 
 # ==========================================
